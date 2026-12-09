@@ -1,5 +1,5 @@
 name: ส่งเทมเพลต
-description: ส่งเทมเพลตให้ผู้ดูแลใส่ในร้าน GoodNatt
+description: ส่งเทมเพลตให้ผู้ดูแลใส่ในร้าน Aranea Notes
 title: "[เทมเพลต] "
 labels: ["template"]
 body:
@@ -39,5 +39,5 @@ body:
     attributes:
       label: สิทธิ์
       options:
-        - label: ฉันเป็นเจ้าของงานนี้ และยินดีให้แจกฟรีใน GoodNatt
+        - label: ฉันเป็นเจ้าของงานนี้ และยินดีให้แจกฟรีใน Aranea Notes
           required: true
